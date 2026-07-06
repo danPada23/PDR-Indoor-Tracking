@@ -1,0 +1,2 @@
+version,device name,recording epoch time,recording time,recording timezone,platform,appVersion,device id,sensors,sampleRateMs,standardisation
+3,Redmi 5,1747493531392,2025-05-17_14-52-11,Europe/Rome,android,1.43.1,d64aba52-220b-484e-805e-dd95b028120c,Accelerometer|Gravity|Gyroscope|Magnetometer|Pedometer|Annotation|TotalAcceleration|MagnetometerUncalibrated|GyroscopeUncalibrated|AccelerometerUncalibrated,10|10|10|10|10||10|10|10|10,false
